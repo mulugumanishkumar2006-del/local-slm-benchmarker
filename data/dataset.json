@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "text": "Google announced a new AI platform powered by Gemini and TensorFlow."
+  },
+  {
+    "id": 2,
+    "text": "Microsoft expanded Azure AI services using OpenAI technology."
+  },
+  {
+    "id": 3,
+    "text": "Meta released improvements to the Llama model family for developers."
+  },
+  {
+    "id": 4,
+    "text": "Amazon introduced new machine learning tools for AWS customers."
+  },
+  {
+    "id": 5,
+    "text": "NVIDIA launched advanced GPU architectures for AI workloads."
+  }
+]
